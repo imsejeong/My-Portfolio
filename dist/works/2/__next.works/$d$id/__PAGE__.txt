@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[30927,["/_next/static/chunks/0pafjie35bc.j.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0x7y~i2ha4ra_.js","/_next/static/chunks/0~v10qhkqcjej.js","/_next/static/chunks/0mjqs66s_0-t~.js"],"ArtworkGallery"]
+3:I[97367,["/_next/static/chunks/0pafjie35bc.j.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0x7y~i2ha4ra_.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"category":"works-undefined","title":"작품 undefined","description":"웹툰 페이지를 스크롤하며 감상하세요"}],[["$","script","script-0",{"src":"/_next/static/chunks/0~v10qhkqcjej.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0mjqs66s_0-t~.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Ye_vq4Bmf4MiJNjVxZnEb"}
+5:null
